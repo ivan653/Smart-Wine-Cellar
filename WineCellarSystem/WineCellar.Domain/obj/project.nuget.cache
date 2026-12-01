@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "fu/DdhiKIxc=",
+  "success": true,
+  "projectFilePath": "/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Domain/WineCellar.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/ivan/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

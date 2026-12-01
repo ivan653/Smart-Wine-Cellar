@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: winecellar-api
+    runtime: docker
+    rootDir: WineCellarSystem
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ASPNETCORE_URLS
+        value: http://0.0.0.0:10000
+      - key: ConnectionStrings__DefaultConnection
+        fromDatabase:
+          name: winecellar-db
+          property: connectionString
+
+databases:
+  - name: winecellar-db
+    plan: free

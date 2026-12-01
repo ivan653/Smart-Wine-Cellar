@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WineCellar.API/WineCellar.API.csproj" />
+  <Project Path="WineCellar.Domain/WineCellar.Domain.csproj" />
+  <Project Path="WineCellar.Infrastructure/WineCellar.Infrastructure.csproj" />
+  <Project Path="WineCellar.Services/WineCellar.Services.csproj" />
+</Solution>

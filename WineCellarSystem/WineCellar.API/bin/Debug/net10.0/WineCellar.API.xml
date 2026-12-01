@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WineCellar.API</name>
+    </assembly>
+    <members>
+        <member name="T:WineCellar.API.Controllers.DevicesController">
+            <summary>
+            Контролер для керування обладнанням системи «Винний погріб».
+            </summary>
+        </member>
+        <member name="M:WineCellar.API.Controllers.DevicesController.GetAll(System.String)">
+            <summary>
+            Повертає список усього обладнання винного погребу з можливістю фільтрації за назвою.
+            </summary>
+            <param name="name">Необов'язковий фрагмент назви пристрою для пошуку.</param>
+            <returns>Список об'єктів DeviceDto зі статусом 200 OK.</returns>
+        </member>
+        <member name="M:WineCellar.API.Controllers.DevicesController.GetById(System.Guid)">
+            <summary>
+            Повертає детальну інформацію про пристрій погребу за його унікальним ідентифікатором.
+            </summary>
+            <param name="id">Унікальний ідентифікатор пристрою (GUID).</param>
+            <returns>Дані пристрою (200 OK) або 404 Not Found, якщо пристрій не знайдено.</returns>
+        </member>
+        <member name="M:WineCellar.API.Controllers.DevicesController.Create(WineCellar.Services.DTOs.CreateDeviceRequest)">
+            <summary>
+            Реєструє новий пристрій у системі «Винний погріб».
+            </summary>
+            <param name="request">Модель із назвою, типом та опціональними показниками мікроклімату.</param>
+            <returns>Створений пристрій зі статусом 201 Created або 400 Bad Request у разі помилок валідації.</returns>
+        </member>
+        <member name="M:WineCellar.API.Controllers.DevicesController.Update(System.Guid,WineCellar.Services.DTOs.UpdateDeviceRequest)">
+            <summary>
+            Повністю оновлює основні редаговані дані пристрою за ідентифікатором.
+            </summary>
+            <param name="id">Унікальний ідентифікатор пристрою (GUID).</param>
+            <param name="request">Нові дані пристрою.</param>
+            <returns>Оновлений пристрій (200 OK), 400 Bad Request або 404 Not Found.</returns>
+        </member>
+        <member name="M:WineCellar.API.Controllers.DevicesController.SetStatus(System.Guid,WineCellar.Services.DTOs.SetDeviceStatusRequest)">
+            <summary>
+            Оновлює статус роботи пристрою у винному погребі (Online, Offline, Maintenance).
+            </summary>
+            <param name="id">Унікальний ідентифікатор пристрою (GUID).</param>
+            <param name="request">Об'єкт із бажаним станом (Status).</param>
+            <returns>Повертає 204 No Content у разі успіху, 400 Bad Request або 404 Not Found.</returns>
+        </member>
+        <member name="M:WineCellar.API.Controllers.DevicesController.Delete(System.Guid)">
+            <summary>
+            Видаляє пристрій із системи за його ідентифікатором.
+            </summary>
+            <param name="id">Унікальний ідентифікатор пристрою (GUID).</param>
+            <returns>Повертає 204 No Content у разі успішного видалення або 404 Not Found.</returns>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

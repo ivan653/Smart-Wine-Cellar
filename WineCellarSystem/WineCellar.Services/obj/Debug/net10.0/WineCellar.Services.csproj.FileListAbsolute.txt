@@ -1,0 +1,17 @@
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Services.deps.json
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Services.dll
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Services.pdb
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Domain.dll
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Infrastructure.dll
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Domain.pdb
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/bin/Debug/net10.0/WineCellar.Infrastructure.pdb
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.csproj.AssemblyReference.cache
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.GeneratedMSBuildEditorConfig.editorconfig
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.AssemblyInfoInputs.cache
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.AssemblyInfo.cs
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.csproj.CoreCompileInputs.cache
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCell.3570B923.Up2Date
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.dll
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/refint/WineCellar.Services.dll
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/WineCellar.Services.pdb
+/home/ivan/ImportantFiles/Універ/4 курс/Розподілені .NET застосунки, веб- та хмарні сервіси/WineCellarSystem/WineCellar.Services/obj/Debug/net10.0/ref/WineCellar.Services.dll
