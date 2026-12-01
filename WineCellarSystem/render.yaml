@@ -1,6 +1,7 @@
 services:
   - type: web
     name: winecellar-api
+    plan: free
     runtime: docker
     rootDir: WineCellarSystem
     dockerfilePath: ./Dockerfile
